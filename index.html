@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LAST HOPE - Equipo de League of Legends</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: "#c89b3c",
+              "gold-dark": "#785a28",
+              "lol-blue": "#0a0e27",
+              "lol-blue-light": "#1a1f3a",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .card-glow:hover {
+        box-shadow: 0 0 30px rgba(200, 155, 60, 0.4);
+      }
+      .champion-img {
+        background-size: cover;
+        background-position: center top;
+      }
+      .role-icon {
+        width: 20px;
+        height: 20px;
+        object-fit: contain;
+        filter: brightness(0) invert(1);
+      }
+      .role-icon-legend {
+        width: 24px;
+        height: 24px;
+        object-fit: contain;
+      }
+      .rank-img {
+        width: 40px;
+        height: 40px;
+        object-fit: contain;
+      }
+    </style>
+  </head>
+  <body class="bg-gradient-to-br from-lol-blue to-lol-blue-light min-h-screen">
+    <!-- Header -->
+    <header
+      class="bg-gradient-to-r from-gold to-gold-dark py-12 px-6 text-center shadow-2xl"
+    >
+      <h1
+        class="text-5xl md:text-6xl font-bold text-white tracking-widest drop-shadow-lg"
+      >
+        LAST HOPE
+      </h1>
+      <p class="text-xl text-white/90 mt-3">Equipo de League of Legends</p>
+      <div class="mt-4 flex justify-center gap-2">
+        <span class="bg-white/20 px-4 py-1 rounded-full text-sm"
+          >🎮 22 Miembros</span
+        >
+      </div>
+    </header>
+
+    <!-- Leyenda de Roles -->
+    <section class="max-w-7xl mx-auto px-6 pt-8">
+      <div class="flex flex-wrap justify-center gap-6 text-white/80 text-sm">
+        <span class="flex items-center gap-2">
+          <img
+            src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-top.png"
+            alt="Top"
+            class="role-icon-legend"
+          />
+          Top
+        </span>
+        <span class="flex items-center gap-2">
+          <img
+            src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-jungle.png"
+            alt="Jungla"
+            class="role-icon-legend"
+          />
+          Jungla
+        </span>
+        <span class="flex items-center gap-2">
+          <img
+            src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png"
+            alt="Mid"
+            class="role-icon-legend"
+          />
+          Mid
+        </span>
+        <span class="flex items-center gap-2">
+          <img
+            src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-bottom.png"
+            alt="ADC"
+            class="role-icon-legend"
+          />
+          ADC
+        </span>
+        <span class="flex items-center gap-2">
+          <img
+            src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png"
+            alt="Soporte"
+            class="role-icon-legend"
+          />
+          Soporte
+        </span>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-6 py-12">
+      <!-- Section Title -->
+      <h2
+        class="text-4xl font-bold text-gold text-center mb-12 uppercase tracking-wider"
+      >
+        Nuestros Jugadores
+      </h2>
+
+      <!-- Players Grid -->
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+      >
+        <!-- Marrufo (Líder) -->
+        <div
+          class="bg-gradient-to-b from-gold/30 to-lol-blue border-2 border-gold rounded-xl p-5 hover:scale-105 transition-all duration-300 card-glow relative"
+        >
+          <div
+            class="absolute -top-2 -right-2 bg-gold text-black text-xs font-bold px-2 py-1 rounded-full"
+          >
+            👑 LÍDER
+          </div>
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-3 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/LeeSin.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-gold font-bold text-lg">Marrufo</h3>
+              <p class="text-white/50 text-xs">LH Marrufo#0524</p>
+              <span class="text-2xl">PE</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-jungle.png"
+              alt="Jungla"
+              class="role-icon"
+            />
+            <span>Jungla</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png"
+              alt="ADC"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Mid</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Lee Sin</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Viego, Udyr , Wukong
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/emerald.svg"
+              alt="Esmeralda"
+              class="rank-img"
+            />
+            <span class="text-gold text-sm font-bold">Esmeralda</span>
+          </div>
+        </div>
+        <!-- Hades -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Ryze.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Hades</h3>
+              <p class="text-white/50 text-xs">LH Ace#Ecu</p>
+              <span class="text-2xl">🇪🇨</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png"
+              alt="Mid"
+              class="role-icon"
+            />
+            <span>Mid</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-top.png"
+              alt="Top"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Top</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Ryze</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Galio, Heimerdinger, Pantheon
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/gold.svg"
+              alt="Oro"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Oro</span>
+          </div>
+        </div>
+        <!-- My Lady -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/MissFortune.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">My Lady</h3>
+              <p class="text-white/50 text-xs">LH My Lady#2624</p>
+              <span class="text-2xl">🇻🇪</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png"
+              alt="Soporte"
+              class="role-icon"
+            />
+            <span>Soporte</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-bottom.png"
+              alt="ADC"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">ADC</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Miss Fortune</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Ahri, Pantheon, Xayah
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/gold.svg"
+              alt="Oro"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Oro</span>
+          </div>
+        </div>
+        <!-- Ale -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Milio.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Ale</h3>
+              <p class="text-white/50 text-xs">LH Ale#VEN4</p>
+              <span class="text-2xl">🇻🇪</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png"
+              alt="Soporte"
+              class="role-icon"
+            />
+            <span>Soporte</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png"
+              alt="Mid"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Mid</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Milio</p>
+            <p class="text-white/60 text-xs">Secundarios: Nami, Mel, Rell</p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/platinum.svg"
+              alt="Platino"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Platino</span>
+          </div>
+        </div>
+        <!-- Valen -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Soraka.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Valen</h3>
+              <p class="text-white/50 text-xs">LH Valen#8206</p>
+              <span class="text-2xl">🇨🇴</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png"
+              alt="ADC"
+              class="role-icon"
+            />
+            <span>Soporte</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-bottom.png"
+              alt="Soporte"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">ADC </span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Soraka</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Lux, Miss Fortune, Caitlyn
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/gold.svg"
+              alt="Platino"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Oro</span>
+          </div>
+        </div>
+        <!-- Zenkooo -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Pantheon.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Zenkooo</h3>
+              <p class="text-white/50 text-xs">LH Gactico#meow</p>
+              <span class="text-2xl">🇻🇪</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-jungle.png"
+              alt="Jungle"
+              class="role-icon"
+            />
+            <span>Jungla</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png"
+              alt="Support"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Soporte</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Pantheon</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Viego, Sylas , Ziggs
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/silver.svg"
+              alt="Plata"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Plata</span>
+          </div>
+        </div>
+
+        <!-- El Mini Banderaz 
+            <div class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-16 h-16 rounded-full border-2 border-gold champion-img" style="background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Zed.png');"></div>
+                    <div>
+                        <h3 class="text-white font-bold text-lg">El Mini Banderaz</h3>
+                        <p class="text-white/50 text-xs">LH Mini#2847</p>
+                        <span class="text-2xl">🇲🇽</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+                    <img src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png" alt="Mid" class="role-icon">
+                    <span>Mid</span>
+                    <span class="text-gold/50">|</span>
+                    <img src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-jungle.png" alt="Jungla" class="role-icon opacity-60">
+                    <span class="text-white/60">Jungla</span>
+                </div>
+                <div class="mb-3">
+                    <p class="text-gold text-sm font-semibold">Main: Zed</p>
+                    <p class="text-white/60 text-xs">Secundarios: Talon, Akali</p>
+                </div>
+                <div class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2">
+                    <img src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/emerald.svg" alt="Esmeralda" class="rank-img">
+                    <span class="text-white text-sm font-bold">Esmeralda II</span>
+                </div>
+            </div>
+            -->
+        <!-- Ninja -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Swain.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Ninja</h3>
+              <p class="text-white/50 text-xs">LH Ninja#7463</p>
+              <span class="text-2xl">🇨🇴</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png"
+              alt="Soporte"
+              class="role-icon"
+            />
+            <span>Soporte</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-jungle.png"
+              alt="Jungla"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Jungla</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Swain</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Lee Sin, Udyr, Leona
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/bronze.svg"
+              alt="Bronze"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Bronce</span>
+          </div>
+        </div>
+
+        <!-- Frosts -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Sett.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Frosts</h3>
+              <p class="text-white/50 text-xs">LH Frosts#1402</p>
+              <span class="text-2xl">🇵🇪</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-top.png"
+              alt="Top"
+              class="role-icon"
+            />
+            <span>Top</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-bottom.png"
+              alt="Soporte"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">ADC</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Sett</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Jax, Irelia, Volibear
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/platinum.svg"
+              alt="Platino"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Platino</span>
+          </div>
+        </div>
+
+        <!-- Morishi -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Caitlyn.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Morishi</h3>
+              <p class="text-white/50 text-xs">LH MORISHI#0510</p>
+              <span class="text-2xl">🇻🇪</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-bottom.png"
+              alt="Soporte"
+              class="role-icon"
+            />
+            <span>ADC</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png"
+              alt="Mid"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Soporte</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Caitlyn</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Miss Fortune, Lux, Lucian
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/bronze.svg"
+              alt="Bronce"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Bronce</span>
+          </div>
+        </div>
+
+        <!-- Eleaxar21 -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Galio.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Eleazar</h3>
+              <p class="text-white/50 text-xs">LH eleaxar21#2128</p>
+              <span class="text-2xl">🇻🇪</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png"
+              alt="ADC"
+              class="role-icon"
+            />
+            <span>Mid</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png"
+              alt="Mid"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Soporte</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Galio</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Karma, Lux, Pantheon
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/bronze.svg"
+              alt="Platino"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Bronce</span>
+          </div>
+        </div>
+
+        <!-- Rowset -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Neeko.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Rowset</h3>
+              <p class="text-white/50 text-xs">LH Rowset#RAWR</p>
+              <span class="text-2xl">🇲🇽</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png"
+              alt="Mid"
+              class="role-icon"
+            />
+            <span>Mid</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-bottom.png"
+              alt="Jungla"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">ADC</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Neeko</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Akali, Zoe, Leblanc
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/silver.svg"
+              alt="Plata"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Plata</span>
+          </div>
+        </div>
+
+        <!-- Jacket -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Ekko.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Jacket</h3>
+              <p class="text-white/50 text-xs">LH jacket#lan1</p>
+              <span class="text-2xl">🇲🇽</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png"
+              alt="Mid"
+              class="role-icon"
+            />
+            <span>Mid</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-top.png"
+              alt="Bottom"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Top</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Ekko</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Rek'Sai, Anivia, Diana
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/emerald.svg"
+              alt="Esmeralda"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Esmeralda</span>
+          </div>
+        </div>
+
+        <!-- Polarsita -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Seraphine.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Polarsita</h3>
+              <p class="text-white/50 text-xs">LH Polarsita#VEN5</p>
+              <span class="text-2xl">🇻🇪</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png"
+              alt="ADC"
+              class="role-icon"
+            />
+            <span>Mid</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png"
+              alt="Top"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Soporte</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Seraphine</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Diana, Lux, Morgana
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/unranked.svg"
+              alt="Unranked"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Unranked</span>
+          </div>
+        </div>
+
+        <!-- Metal Raider -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Aatrox.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Metal Raider</h3>
+              <p class="text-white/50 text-xs">LH METAL RAIDER#DARK</p>
+              <span class="text-2xl">🇻🇪</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-top.png"
+              alt="Top"
+              class="role-icon"
+            />
+            <span>Top</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-jungle.png"
+              alt="Mid"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Jungla</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Aatrox</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Viego, Varus, Mordekaiser
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/gold.svg"
+              alt="Esmeralda"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Oro</span>
+          </div>
+        </div>
+
+        <!-- Izza -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Samira.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Izza</h3>
+              <p class="text-white/50 text-xs">LH Izza#Wawe</p>
+              <span class="text-2xl">🇲🇽</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-bottom.png"
+              alt="Mid"
+              class="role-icon"
+            />
+            <span>ADC</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png"
+              alt="Soporte"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Mid</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Samira</p>
+            <p class="text-white/60 text-xs">Secundarios: Yuumi, Neeko, Sett</p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/platinum.svg"
+              alt="Platino"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Platino</span>
+          </div>
+        </div>
+
+        <!-- Sr Hielo -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Lux.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Sr Hielo</h3>
+              <p class="text-white/50 text-xs">Sr Hielo#LAN</p>
+              <span class="text-2xl">🇻🇪</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png"
+              alt="Jungla"
+              class="role-icon"
+            />
+            <span>Mid</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png"
+              alt="Soporte"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Soporte</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Lux</p>
+            <p class="text-white/60 text-xs">Secundarios: Zoe, Illaoi</p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/silver.svg"
+              alt="Plata"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Plata</span>
+          </div>
+        </div>
+
+        <!-- Amanchezzz -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Akali.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Amanchezzz</h3>
+              <p class="text-white/50 text-xs">LH Amanchezzz#3453</p>
+              <span class="text-2xl">🇸🇻</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png"
+              alt="ADC"
+              class="role-icon"
+            />
+            <span>Mid</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-bottom.png"
+              alt="Top"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">ADC</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Akali</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Samira, Jhin, Xayah
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/emerald.svg"
+              alt="Esmeralda"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Esmeralda </span>
+          </div>
+        </div>
+
+        <!-- Marko -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Trundle.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Marko</h3>
+              <p class="text-white/50 text-xs">LH Marko#POLO</p>
+              <span class="text-2xl">🇻🇪</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-top.png"
+              alt="Top"
+              class="role-icon"
+            />
+            <span>Top</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-jungle.png"
+              alt="Jungla"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Jungla</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Trundle</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Wukong, Samira, Darius
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/gold.svg"
+              alt="Oro"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Oro</span>
+          </div>
+        </div>
+
+        <!-- Fenix -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Rakan.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Fenix</h3>
+              <p class="text-white/50 text-xs">LH FENIX#LAN1</p>
+              <span class="text-2xl">🇲🇽</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-jungle.png"
+              alt="Mid"
+              class="role-icon"
+            />
+            <span>Jungla</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png"
+              alt="Soporte"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Soporte</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Rakan</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Leona, Ahri, Wukong
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/silver.svg"
+              alt="Plata"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Plata</span>
+          </div>
+        </div>
+
+        <!-- Bandezaz -->
+        <div
+          class="bg-gradient-to-b from-lol-blue-light to-lol-blue border-2 border-gold/50 rounded-xl p-5 hover:border-gold hover:scale-105 transition-all duration-300 card-glow"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-16 h-16 rounded-full border-2 border-gold champion-img"
+              style="
+                background-image: url('https://ddragon.leagueoflegends.com/cdn/14.1.1/img/champion/Brand.png');
+              "
+            ></div>
+            <div>
+              <h3 class="text-white font-bold text-lg">Banderaz</h3>
+              <p class="text-white/50 text-xs">LH PELON#2087</p>
+              <span class="text-2xl">🇲🇽</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mb-2 text-white/80 text-sm">
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png"
+              alt="Soporte"
+              class="role-icon"
+            />
+            <span>Soporte</span>
+            <span class="text-gold/50">|</span>
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-jungle.png"
+              alt="Jungla"
+              class="role-icon opacity-60"
+            />
+            <span class="text-white/60">Jungla</span>
+          </div>
+          <div class="mb-3">
+            <p class="text-gold text-sm font-semibold">Main: Brand</p>
+            <p class="text-white/60 text-xs">
+              Secundarios: Blitzcrank, Xin Zhao, Malphite
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-lol-blue-light/50 rounded-lg p-2"
+          >
+            <img
+              src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-mini-crests/unranked.svg"
+              alt="Diamante"
+              class="rank-img"
+            />
+            <span class="text-white text-sm font-bold">Unranked</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    
+  </body>
+</html>
